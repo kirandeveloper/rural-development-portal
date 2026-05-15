@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="hi">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>सूर्यपुरा ग्राम विकास पोर्टल</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    </head>
+    <body>
+        <!-- HEADER -->
+        <header>
+            <div class="logo">
+            सूर्यपुरा ग्राम विकास
+            </div>
+            <div class="menu-toggle" onclick="openSidebar()">
+            ☰
+            </div>
+            <nav class="desktop-nav">
+            <a href="#">गांव विकास</a>
+            <a href="#">समाचार</a>
+            <a href="#">संपर्क</a>
+            </nav>
+        </header>
+        <!-- MOBILE SIDEBAR -->
+        <div class="sidebar-overlay" id="sidebarOverlay" onclick="closeSidebar()"></div>
+        <div class="mobile-sidebar" id="mobileSidebar">
+            <div class="close-btn" onclick="closeSidebar()">
+            ✕
+            </div>
+            <a href="#">गांव विकास</a>
+            <a href="#">समाचार</a>
+            <a href="#">संपर्क</a>
+        </div>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-text">
+            <h1>
+                डिजिटल गांव की ओर एक नया कदम
+            </h1>
+            <p>
+                सूर्यपुरा ग्राम विकास पोर्टल गांव की शिक्षा, किसान विकास,
+                पंचायत सेवाएं और डिजिटल पहचान को एक मंच पर लाता है।
+            </p>
+            <a href="#" class="btn">
+                Explore Village
+            </a>
+            </div>
+            <div class="leader-card">
+            <img src="img/user.png" alt="Leader" />
+            <h3>
+                श्री रामप्रसाद जी
+            </h3>
+            <p>
+                Visionary Rural Development Ambassador
+            </p>
+            </div>
+        </section>
+        <!-- SOCIAL POSTS -->
+        <section class="section social-section">
+            <div class="section-title">
+            <h2>Social Media Posts</h2>
+            <p>
+                गांव की प्रेरणादायक कहानियां
+            </p>
+            </div>
+            <div class="social-carousel">
+
+                <button class="carousel-btn prev-btn"
+                    onclick="scrollCarousel(-350)">
+                    &#10094;
+                </button>
+
+                <div class="social-posts" id="socialCarousel">
+
+                    <!-- CARD 1 -->
+                    <div class="social-card">
+                        <img src="img/kisanrak.jpg">
+                        <div class="social-content">
+                            <h3>किसान सशक्तिकरण</h3>
+                            <p>आधुनिक खेती से उत्पादन में 40% वृद्धि।</p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="social-card">
+                        <img src="img/digital-education.jpg">
+                        <div class="social-content">
+                            <h3>डिजिटल शिक्षा</h3>
+                            <p>स्मार्ट क्लास और डिजिटल लर्निंग शुरू।</p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="social-card">
+                        <img src="img/road-dev.jpg">
+                        <div class="social-content">
+                            <h3>सड़क विकास</h3>
+                            <p>नई सड़क और स्ट्रीट लाइट परियोजना पूरी।</p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 4 -->
+                    <div class="social-card">
+                        <img src="img/womenemp.png">
+                        <div class="social-content">
+                            <h3>महिला सशक्तिकरण</h3>
+                            <p>महिला समूहों को डिजिटल प्रशिक्षण।</p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 5 -->
+                    <div class="social-card">
+                        <img src="img/holifestival.png">
+                        <div class="social-content">
+                            <h3>ग्राम उत्सव</h3>
+                            <p>सूर्यपुरा में सांस्कृतिक और युवा विकास कार्यक्रम आयोजित।</p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 6 -->
+                    <div class="social-card">
+                        <img src="img/clean-water.png">
+                        <div class="social-content">
+                            <h3>स्वच्छ जल अभियान</h3>
+                            <p>गांव में हर घर तक स्वच्छ पेयजल पहुंचाने का अभियान सफल रहा।</p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 7 -->
+                    <div class="social-card">
+                        <img src="img/new-school.png">
+                        <div class="social-content">
+                            <h3>नया विद्यालय भवन</h3>
+                            <p>सूर्यपुरा में आधुनिक सुविधाओं वाला नया स्कूल भवन शुरू हुआ।</p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 8 -->
+                    <div class="social-card">
+                        <img src="img/farming.png">
+                        <div class="social-content">
+                            <h3>जैविक खेती अभियान</h3>
+                            <p>किसानों को जैविक खेती और आधुनिक तकनीक का प्रशिक्षण दिया गया।</p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 9 -->
+                    <div class="social-card">
+                        <img src="img/grampahchat-bhaitak.jpg">
+                        <div class="social-content">
+                            <h3>ग्राम पंचायत बैठक</h3>
+                            <p>गांव विकास और डिजिटल सेवाओं पर पंचायत की विशेष बैठक आयोजित।</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-btn next-btn"
+                    onclick="scrollCarousel(350)">
+                    &#10095;
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <p>
+            © 2026 सूर्यपुरा ग्राम विकास पोर्टल |
+            Digital India Initiative
+            </p>
+
+        </footer>
+
+        <!-- SCRIPT -->
+
+        <script>
+
+            function scrollCarousel(amount) {
+
+            document.getElementById('socialCarousel')
+                .scrollBy({
+                left: amount,
+                behavior: 'smooth'
+                });
+
+            }
+
+            function openSidebar() {
+
+            document.getElementById('mobileSidebar')
+                .classList.add('active');
+
+            document.getElementById('sidebarOverlay')
+                .classList.add('active');
+
+            }
+
+            function closeSidebar() {
+
+            document.getElementById('mobileSidebar')
+                .classList.remove('active');
+
+            document.getElementById('sidebarOverlay')
+                .classList.remove('active');
+
+            }
+
+        </script>
+
+    </body>
+
+</html>

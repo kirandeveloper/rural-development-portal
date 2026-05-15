@@ -1,0 +1,373 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      overflow-x: hidden;
+      background: #f5f8f3;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0d5c3f, #2d8a5a);
+      color: white;
+      padding: 15px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+    }
+
+    .desktop-nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 32px;
+      cursor: pointer;
+      color: white;
+    }
+
+    /* MOBILE SIDEBAR */
+
+    .mobile-sidebar {
+      position: fixed;
+      top: 0;
+      left: -260px;
+      width: 250px;
+      height: 100%;
+      background: white;
+      z-index: 2000;
+      padding-top: 80px;
+      transition: 0.4s ease;
+      box-shadow: 5px 0 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .mobile-sidebar.active {
+      left: 0;
+    }
+
+    .mobile-sidebar a {
+      display: block;
+      padding: 18px 25px;
+      text-decoration: none;
+      color: #222;
+      font-size: 18px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .mobile-sidebar a:hover {
+      background: #f5f5f5;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      font-size: 30px;
+      cursor: pointer;
+    }
+
+    .sidebar-overlay {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.45);
+      top: 0;
+      left: 0;
+      opacity: 0;
+      visibility: hidden;
+      transition: 0.3s ease;
+      z-index: 1500;
+    }
+
+    .sidebar-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 8%;
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.45),
+          rgba(0, 0, 0, 0.45)),
+        url('../img/digital-village-banner.jpg') center/cover no-repeat;
+
+      color: white;
+      gap: 40px;
+    }
+
+    .hero-text {
+      max-width: 600px;
+    }
+
+    .hero-text h1 {
+      font-size: 54px;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 30px;
+      background: #ffd54f;
+      color: #222;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #fff176;
+      transform: translateY(-2px);
+    }
+
+    .leader-card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(8px);
+      border-radius: 20px;
+      padding: 25px;
+      width: 320px;
+      text-align: center;
+    }
+
+    .leader-card img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+      margin-bottom: 15px;
+    }
+
+    /* SOCIAL */
+
+    .section {
+      padding: 80px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 38px;
+      color: #0d5c3f;
+      margin-bottom: 10px;
+    }
+
+    .social-section {
+      background: #eef6ef;
+    }
+
+    .social-carousel {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        padding: 0 55px;
+    }
+
+    .social-posts {
+        display: flex;
+        gap: 25px;
+        overflow-x: auto;
+        scroll-behavior: smooth;
+        scrollbar-width: none;
+        padding: 10px 0;
+    }
+
+    .social-posts::-webkit-scrollbar {
+        display: none;
+    }
+
+    .social-card {
+        min-width: 320px;
+        max-width: 320px;
+        background: #fff;
+        border-radius: 18px;
+        overflow: hidden;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        flex-shrink: 0;
+        transition: 0.3s ease;
+    }
+
+    .social-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .social-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .social-content {
+        padding: 18px;
+    }
+
+    .social-content h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+        color: #0d5c3f;
+    }
+
+    .social-content p {
+        font-size: 15px;
+        color: #555;
+        line-height: 1.6;
+    }
+
+    /* CAROUSEL BUTTON */
+
+    .carousel-btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 45px;
+        height: 45px;
+        border: none;
+        border-radius: 50%;
+        background: #2d8a5a;
+        color: white;
+        font-size: 22px;
+        cursor: pointer;
+        z-index: 20;
+        transition: 0.3s ease;
+    }
+
+    .carousel-btn:hover {
+        background: #0d5c3f;
+    }
+
+    .prev-btn {
+        left: 0;
+    }
+
+    .next-btn {
+        right: 0;
+    }
+
+    footer {
+      background: #0d5c3f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* MOBILE */
+
+    @media(max-width: 900px) {
+
+      .desktop-nav {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text h1 {
+        font-size: 38px;
+      }
+
+      .leader-card {
+        width: 100%;
+        max-width: 320px;
+      }
+
+      .social-section{
+        padding: 80px 3%;
+      }
+
+     .social-carousel {
+          padding: 0 15px;
+      }
+
+      .social-posts {
+          gap: 15px;
+          padding-bottom: 10px;
+      }
+
+      .social-card {
+          min-width: calc(100vw - 40px);
+          max-width: calc(100vw - 40px);
+          border-radius: 15px;
+      }
+
+      .social-card img {
+          height: 220px;
+      }
+
+      .social-content {
+          padding: 15px;
+      }
+
+      .social-content h3 {
+          font-size: 18px;
+      }
+
+      .social-content p {
+          font-size: 14px;
+      }
+
+      .carousel-btn {
+          width: 38px;
+          height: 38px;
+          font-size: 18px;
+      }
+
+      .prev-btn {
+          left: 2px;
+      }
+
+      .next-btn {
+          right: 2px;
+      }
+
+      .social-card {
+        min-width: 260px;
+      }
+
+      .section-title h2 {
+        font-size: 28px;
+      }
+    }
